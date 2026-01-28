@@ -1,0 +1,7 @@
+{
+  "name": "FINTAL - Financial Ecosystem México",
+  "description": "Una plataforma integral para dominar tu riqueza a través de educación, comunidad y tecnología avanzada impulsada por IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

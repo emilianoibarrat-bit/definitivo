@@ -1,0 +1,40 @@
+/*
+  Global styles & mobile responsiveness helpers.
+  This file is referenced in index.html as /index.css.
+*/
+
+/* Prevent horizontal scroll caused by wide shadows / fixed-width elements */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Make media scale down on small screens */
+img, video, canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Reusable custom scrollbar (some components also include their own styles) */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15);
+  border-radius: 999px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.25);
+}
+
+/* Small-screen safety: keep modals usable */
+@media (max-width: 640px) {
+  .auth-modal-content {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
